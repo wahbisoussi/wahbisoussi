@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on **Ascend,a EdTech Web Application**
 - 🌱 I’m currently learning **FastAPI**
-- 👨‍💻 All of my projects are available at [github.com/wahbisoussi](https://github.com/wahbisoussi) *(Most are private — reach out if you'd like demo access)*
+- 👨‍💻 All of my projects are available at [github.com/wahbisoussi](https://github.com/wahbisoussi) *(Most of them are private — reach out if you want to take a look at the repos)*
 - 💬 Ask me about **Spring Boot, Angular and DevOps**
 - 📫 How to reach me: **wahbi.soussi@gmail.com**
 
