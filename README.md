@@ -4,7 +4,7 @@
 - 🔭 I’m currently working on **Ascend, a Personal Project related to E-Learning Marketplace**
 - 🌱 I’m currently learning **FastAPI**
 - 👨‍💻 All of my projects are available at [github.com/wahbisoussi](https://github.com/wahbisoussi) *(Most of them are private — reach out if you want to take a look at the repos)*
-- 💬 Ask me about **Spring Boot, Angular and DevOps**
+- 💬 Ask me about **Spring Boot, FastAPI** and I'm Also Open for helping you with any project you're building in, same thing for resolving any issue you face.
 
 <p align="center">
   <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMnJheGxlN2tneHBkYmJ5a3hib2Z6MHRseTI4aHVmZTg3cHE1YTNmcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RrtxT8x8rcKTAJbMFe/giphy.gif" width="400" alt="Coding GIF" />
