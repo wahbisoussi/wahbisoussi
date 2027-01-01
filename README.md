@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Wahbi</h1>
-<h3 align="center">A passionate Backend Engineer</h3>
+<h3 align="center">A passionate Software Engineer Here</h3>
 
-- 🔭 I’m currently working on **Ascend,a EdTech Web Application**
+- 🔭 I’m currently working on **Ascend, a Personal Project related to E-Learning Marketplace**
 - 🌱 I’m currently learning **FastAPI**
 - 👨‍💻 All of my projects are available at [github.com/wahbisoussi](https://github.com/wahbisoussi) *(Most of them are private — reach out if you want to take a look at the repos)*
 - 💬 Ask me about **Spring Boot, Angular and DevOps**
